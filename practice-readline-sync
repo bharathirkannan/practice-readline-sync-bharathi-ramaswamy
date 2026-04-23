@@ -1,0 +1,20 @@
+const input = require('readline-sync');
+let firstName = input.question("What is your First Name? : ");
+let lastName = input.question("What is your Last Name? : ");
+console.log("Welcome " + firstName + " " + lastName + "!");
+console.log("There will be 5 questions about your learning experience in Javascript");
+let question1 = input.questionFloat("How would you rate your understanding of Data Types, 1 being worst and 5 being best? : ");
+let question2 = input.question("How well did you understand variables? : ");
+let question3 = input.question("how clear are you in operations topic? : ");
+let question4 = input.question("What is the value of a variable that has been declared but not assigned a value? : ");
+let question5 = input.question("Which operator is used to concatenate strings in JavaScript? : ");
+console.log("You have given " + question1 + " rating for data types topic");
+console.log("you have " + question2 + " understanding about variables.");
+console.log("you have " + question3 + " clear about operations topic");
+console.log("Your ans for the question: What is the value of a variable that has been declared but not assigned a value? : " + question4);
+console.log("Your ans for the question: Which operator is used to concatenate strings in JavaScript? : " + question5);
+
+
+//let num1 = Number(input.question("Enter a number: "));
+//let num2 = Number(input.question("Enter another number: "));
+//console.log(num1 + num2);
