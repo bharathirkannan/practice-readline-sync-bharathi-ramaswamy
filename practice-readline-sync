@@ -13,8 +13,3 @@ console.log("you have " + question2 + " understanding about variables.");
 console.log("you have " + question3 + " clear about operations topic");
 console.log("Your ans for the question: What is the value of a variable that has been declared but not assigned a value? : " + question4);
 console.log("Your ans for the question: Which operator is used to concatenate strings in JavaScript? : " + question5);
-
-
-//let num1 = Number(input.question("Enter a number: "));
-//let num2 = Number(input.question("Enter another number: "));
-//console.log(num1 + num2);
